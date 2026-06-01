@@ -1,0 +1,2252 @@
+{
+  "summary": {
+    "total": 5,
+    "vs_scraped": {
+      "passed": 3,
+      "partial": 1,
+      "failed": 1
+    },
+    "vs_chunks": {
+      "passed": 1,
+      "partial": 0,
+      "failed": 4
+    },
+    "chunk_quality": {
+      "passed": 5,
+      "partial": 0,
+      "failed": 0
+    }
+  },
+  "results": [
+    {
+      "question": "What are the main reasons to choose Mechsoft for software product development?",
+      "question_type": "single_source",
+      "answer": "Here are the main reasons to choose Mechsoft for software product development:\n\n1. **Innovative & Custom Solutions** – Mechsoft specializes in complex and custom software product development, especially for problems others couldn't solve. They use unconventional, out-of-the-box thinking and algorithm development to tackle mission-critical situations, tough integrations, and limited timelines.\n\n2. **Proven Track Record & Experience** – With 28+ years of experience, they have designed, architected, and delivered over 40 products. They have 29+ years of trusted client relationships and have served 150+ countries across 20+ industries.\n\n3. **Business-Specific Expertise** – They act as a trusted technology partner who understands your specific business needs. They study your competition and tech trends to keep you ahead, manage support, upgrades, and security end-to-end, and offer 24/7 assistance during emergencies.\n\n4. **Productivity per Dollar (Not Just Low Cost)** – Mechsoft focuses on productivity per dollar spent, not just low hourly rates. They use reusable components, proven frameworks, and cross-domain expertise to ensure high efficiency, faster delivery, and maximum ROI.\n\n5. **Stability & Long-Term Relationships** – They have 13+ years of trusted relationships with clients, ensuring reliability and quality. Their low attrition rate (employees serving 5-15 years) provides stability and deep understanding of client businesses.\n\n6. **Accelerated Development with Ready Modules** – Having built dozens of product components, they bring reliability and speed using proven assets like IntelliBlocks, Rule Engine, Search Engine, Compilers, and Scripting Languages, saving time and effort.\n\n7. **Startup Tech Mentoring** – For startups, Mechsoft acts as a virtual CTO, helping with technology selection, validating and refining ideas, and planning phases of success. They help non-tech founders focus on their innovation while handling all technology groundwork and architecture.",
+      "conversation_id": "conv_knlhX2a3KBhU6UYm",
+      "sources": [],
+      "status": "success",
+      "expected_answer_scraped": "Based solely on the provided content, the main reasons to choose Mechsoft for software product development are:\n\n- **Proven Track Record & Experience:** Mechsoft has 28+ years of product development experience, 13+ years of trusted client relationships, and has successfully implemented 40+ enterprise products across the globe. They have developed their own products as well as products for large enterprises and startups.\n- **Innovation & Complex Problem Solving:** They have a proven track record of innovating for real tangible benefits, using unconventional out-of-the-box thinking and algorithm development. They enjoy complex and custom software product development challenges, including mission-critical situations, tough problems, and integrations. They have developed web crawlers, their own search engine, rule engines, interpreters, compilers, and scripting languages.\n- **Affordable, Trusted, Reliable Tech Partner (ART):** They position themselves as an ideal tech partner, especially for startups, offering virtual CTO services. They help avoid misconceptions of MVP and tech pitfalls, allowing clients to focus on their innovations while Mechsoft handles the technology groundwork and architecture.\n- **Business-Specific Solutions:** They are a trusted technology partner who understands business needs, delivering custom solutions across multiple industries including Retail, Healthcare, Education, Food, Legal, Telecom, and Fashion. They focus on streamlining operations, superior user experience, and delivering a competitive edge through domain-specific insights.\n- **Reliability, Transparency & Productivity:** They are trusted by clients for 10+ years as an outsourcing partner, offering reliability, transparency, quality, and most importantly, productivity per dollar spent. They focus on value through productivity, combining reusable components and efficient development for the best ROI.\n- **CTO-Level Guidance:** They provide strategic software development for startups with CTO-level guidance, designed to avoid pitfalls, optimize budgets, and scale faster.\n- **Legacy Software Modernization:** They can help businesses that are losing time or productivity due to bad software infrastructure by connecting their software infrastructure with Mechsoft’s expertise and intellect blocks.\n- **AI-Assisted, Human-Led Engineering:** They use AI to accelerate execution and reduce repetitive effort, but architectural decisions, business rules, and security models remain fully human-led and accountable.\n- **Accelerated Development with Pre-Built Components:** They utilize readily available modules and pre-built components, such as IntelliBlocks, Rule Engine, Search Engine, Compilers, and Scripting Languages, to speed up delivery without compromising quality.\n- **Right Phasing of the Product:** Their experience helps plan product phases strategically, getting the first version out quickly while showcasing something new and extraordinary, going beyond a typical MVP.\n- **Technology Adaptability:** They have worked on all the latest software development technologies, from AI and React to cloud-native stacks, and can adapt to any new technology in record time.\n- **Scalability:** They design scalable architectures and strategies for expansion, allowing products to seamlessly handle growing user bases and changing market dynamics.\n- **Client Collaboration & Communication:** They establish strong communication protocols from the beginning, involving clients at every stage—planning, development, UAT, and deployment—to minimize risks and ensure smoother delivery.\n- **Rigorous Quality Assurance:** Their QA team ensures rigorous testing across all stages, including multi-platform testing, stress/load testing, vulnerability/security testing (VAPT), automation testing, and AI-enhanced testing processes.\n- **Ongoing Maintenance & Support:** They provide continuous updates, bug fixes, improvements, and domain-specific enhancements. They implement shadow resource planning to ensure continuity and reliable support.\n- **Handling Critical Projects & IP Security:** They deliver structured execution, full ownership, and consistent quality for business-critical projects. They are trusted with IP and confidentiality due to ethical practices and secure development environments.\n- **Direct Access to Decision Makers:** They offer direct communication with management and senior technical experts, setting them apart from many large software development outsourcing companies.\n- **Stability & Strong Team:** With over 28 years of experience and a low attrition rate (employees serving 5-15 years), they ensure reliability and long-standing expertise. Their strong HR team uses a rigorous selection process to find top talent and builds shadow resources for continuity.",
+      "expected_answer_chunks": "Based solely on the provided content, the main reasons to choose Mechsoft for software product development are:\n\n- **Proven Track Record & Experience:** Mechsoft has over 28 years of product development experience, with 29+ years of trusted client relationships. They have successfully designed, architected, and delivered 40+ products, serving 150+ countries and powering 20+ industries. They have done custom software product development for large enterprises, startups, and for their own products.\n\n- **Innovation & Complex Problem Solving:** Mechsoft specializes in unconventional, out-of-the-box thinking and algorithm development. They enjoy complex and custom software product development challenges, especially those where previous teams have failed. They have developed their own web crawlers, search engine, rule engines, compilers, scripting languages, and breakthrough technologies. They guarantee innovative solutions and ideas for any business case.\n\n- **Focus on Business Value & Growth:** Mechsoft acts as a trusted technology partner who understands your business. They handle the technology groundwork and architecture so you can focus on your innovations and growth. They study your competition and tech trends to keep you ahead, and they manage support, upgrades, and security end-to-end. Their goal is to contribute significantly to your business through growth, cost savings, increased efficiency, and new business models.\n\n- **Reliability, Trust, & Long-Term Partnership:** Mechsoft is described as an Affordable, Trusted, Reliable Tech Partner (ART). They are trusted with IP and confidentiality, known for ethical practices and secure development environments. They have 13+ years of trusted client relationships and a low attrition rate, with employees serving 5-15 years, ensuring continuity and accumulated expertise for your product.\n\n- **Strategic & Quality-Focused Development:** They provide CTO-level guidance for startups to avoid pitfalls, optimize budgets, and scale faster. Their approach includes smart phasing of the product to get the first version out quickly while showcasing real value and differentiation. They design scalable architectures for expansion and emphasize rigorous quality assurance, including stress, load, vulnerability, and security testing.\n\n- **Accelerated & Efficient Development:** Mechsoft utilizes pre-built components and ready modules (like IntelliBlocks, Rule Engine, Search Engine) to speed up delivery without compromising quality. They focus on productivity per dollar, combining reusable components with efficient development for the best ROI. They also use AI to accelerate execution by reducing repetitive effort in analysis, validation, and testing.\n\n- **Domain Expertise & Adaptability:** Their team can dive into any domain, ensuring software products fit perfectly with business objectives and industry processes. They have built tailored solutions across industries like Retail, Healthcare, Education, Food, Legal, Telecom, and Fashion. They have worked on all the latest technologies (AI, React, cloud-native stacks) and can adapt to new technology in record time.\n\n- **Client Collaboration & Support:** Mechsoft establishes strong communication protocols from the beginning, involving clients at every stage (planning, development, UAT, deployment). They offer direct access to decision makers and senior technical experts. They provide 24/7 assistance during tech and business emergencies, continuous updates, bug fixes, and shadow resource planning for reliable ongoing support.",
+      "judge_vs_scraped": {
+        "result": "FAIL",
+        "reason": "judge failed",
+        "score": 0,
+        "label": "FAIL",
+        "missing_info": [],
+        "key_concepts_expected": [],
+        "concepts_covered": [],
+        "coverage_percent": 0,
+        "to_reach_10": "",
+        "step1_concepts": [],
+        "step2_matching": [],
+        "step3_scoring": {}
+      },
+      "score_vs_scraped": 0,
+      "result_vs_scraped": "FAIL",
+      "judge_vs_chunks": {
+        "result": "FAIL",
+        "reason": "judge failed",
+        "score": 0,
+        "label": "FAIL",
+        "missing_info": [],
+        "key_concepts_expected": [],
+        "concepts_covered": [],
+        "coverage_percent": 0,
+        "to_reach_10": "",
+        "step1_concepts": [],
+        "step2_matching": [],
+        "step3_scoring": {}
+      },
+      "score_vs_chunks": 0,
+      "result_vs_chunks": "FAIL",
+      "judge_chunk_quality": {
+        "step1_concepts": [
+          {
+            "concept": "Proven Track Record & Experience",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "28+ years experience",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "13+ years trusted relationships",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "40+ enterprise products",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Innovation & Complex Problem Solving",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Unconventional out-of-the-box thinking",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Algorithm development",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Mission-critical situations",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Affordable, Trusted, Reliable Tech Partner (ART)",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Virtual CTO services",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Avoid MVP misconceptions",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Focus on innovations",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Business-Specific Solutions",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Multiple industries",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Streamlining operations",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Reliability, Transparency & Productivity",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Productivity per dollar",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "CTO-Level Guidance",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Optimize budgets",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Scale faster",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Legacy Software Modernization",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "AI-Assisted, Human-Led Engineering",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Pre-Built Components",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Right Phasing of Product",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Technology Adaptability",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Scalability",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Client Collaboration & Communication",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Rigorous Quality Assurance",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Ongoing Maintenance & Support",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Handling Critical Projects & IP Security",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Direct Access to Decision Makers",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Stability & Strong Team",
+            "importance": "SUPPORTING"
+          }
+        ],
+        "step2_matching": [
+          {
+            "concept": "Proven Track Record & Experience",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Proven Track Record & Experience"
+          },
+          {
+            "concept": "28+ years experience",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "over 28 years of product development experience"
+          },
+          {
+            "concept": "13+ years trusted relationships",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "13+ years of trusted client relationships"
+          },
+          {
+            "concept": "40+ enterprise products",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "40+ products"
+          },
+          {
+            "concept": "Innovation & Complex Problem Solving",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Innovation & Complex Problem Solving"
+          },
+          {
+            "concept": "Unconventional out-of-the-box thinking",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "unconventional, out-of-the-box thinking"
+          },
+          {
+            "concept": "Algorithm development",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "algorithm development"
+          },
+          {
+            "concept": "Mission-critical situations",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "especially those where previous teams have failed"
+          },
+          {
+            "concept": "Affordable, Trusted, Reliable Tech Partner (ART)",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Affordable, Trusted, Reliable Tech Partner (ART)"
+          },
+          {
+            "concept": "Virtual CTO services",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "CTO-level guidance"
+          },
+          {
+            "concept": "Avoid MVP misconceptions",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Focus on innovations",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "focus on your innovations and growth"
+          },
+          {
+            "concept": "Business-Specific Solutions",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Domain Expertise & Adaptability"
+          },
+          {
+            "concept": "Multiple industries",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "Retail, Healthcare, Education, Food, Legal, Telecom, and Fashion"
+          },
+          {
+            "concept": "Streamlining operations",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "streamlining operations"
+          },
+          {
+            "concept": "Reliability, Transparency & Productivity",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Reliability, Trust, & Long-Term Partnership"
+          },
+          {
+            "concept": "Productivity per dollar",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "productivity per dollar"
+          },
+          {
+            "concept": "CTO-Level Guidance",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "CTO-level guidance"
+          },
+          {
+            "concept": "Optimize budgets",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "optimize budgets"
+          },
+          {
+            "concept": "Scale faster",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "scale faster"
+          },
+          {
+            "concept": "Legacy Software Modernization",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "AI-Assisted, Human-Led Engineering",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "use AI to accelerate execution by reducing repetitive effort"
+          },
+          {
+            "concept": "Pre-Built Components",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "pre-built components and ready modules"
+          },
+          {
+            "concept": "Right Phasing of Product",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "smart phasing of the product"
+          },
+          {
+            "concept": "Technology Adaptability",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "can adapt to new technology in record time"
+          },
+          {
+            "concept": "Scalability",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "design scalable architectures"
+          },
+          {
+            "concept": "Client Collaboration & Communication",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "Client Collaboration & Support"
+          },
+          {
+            "concept": "Rigorous Quality Assurance",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "rigorous quality assurance"
+          },
+          {
+            "concept": "Ongoing Maintenance & Support",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "continuous updates, bug fixes, and shadow resource planning"
+          },
+          {
+            "concept": "Handling Critical Projects & IP Security",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "trusted with IP and confidentiality"
+          },
+          {
+            "concept": "Direct Access to Decision Makers",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "direct access to decision makers"
+          },
+          {
+            "concept": "Stability & Strong Team",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "low attrition rate, with employees serving 5-15 years"
+          }
+        ],
+        "step3_scoring": {
+          "total_critical": 7,
+          "matched_critical": 7,
+          "missed_critical": 0,
+          "total_supporting": 25,
+          "matched_supporting": 23,
+          "missed_supporting": 2,
+          "base_score": 10,
+          "modifiers": 0,
+          "final_score": 10
+        },
+        "score": 10,
+        "label": "FULL",
+        "concepts_missing": [
+          "Avoid MVP misconceptions",
+          "Legacy Software Modernization"
+        ],
+        "reasoning": "All 7 critical concepts are fully matched, covering core value propositions like proven track record, innovation, ART partnership, focus on growth, business-specific solutions, reliability, and CTO guidance. Only 2 minor supporting concepts (MVP misconceptions and legacy modernization) are missing, which does not significantly impact the overall quality.",
+        "suggested_improvement": "To reach a perfect 10/10, include explicit mention of avoiding MVP misconceptions and legacy software modernization services to fully align with the expected answer.",
+        "result": "PASS",
+        "key_concepts_expected": [
+          "Proven Track Record & Experience",
+          "28+ years experience",
+          "13+ years trusted relationships",
+          "40+ enterprise products",
+          "Innovation & Complex Problem Solving",
+          "Unconventional out-of-the-box thinking",
+          "Algorithm development",
+          "Mission-critical situations",
+          "Affordable, Trusted, Reliable Tech Partner (ART)",
+          "Virtual CTO services",
+          "Avoid MVP misconceptions",
+          "Focus on innovations",
+          "Business-Specific Solutions",
+          "Multiple industries",
+          "Streamlining operations",
+          "Reliability, Transparency & Productivity",
+          "Productivity per dollar",
+          "CTO-Level Guidance",
+          "Optimize budgets",
+          "Scale faster",
+          "Legacy Software Modernization",
+          "AI-Assisted, Human-Led Engineering",
+          "Pre-Built Components",
+          "Right Phasing of Product",
+          "Technology Adaptability",
+          "Scalability",
+          "Client Collaboration & Communication",
+          "Rigorous Quality Assurance",
+          "Ongoing Maintenance & Support",
+          "Handling Critical Projects & IP Security",
+          "Direct Access to Decision Makers",
+          "Stability & Strong Team"
+        ],
+        "concepts_covered": [
+          "Proven Track Record & Experience",
+          "28+ years experience",
+          "13+ years trusted relationships",
+          "40+ enterprise products",
+          "Innovation & Complex Problem Solving",
+          "Unconventional out-of-the-box thinking",
+          "Algorithm development",
+          "Mission-critical situations",
+          "Affordable, Trusted, Reliable Tech Partner (ART)",
+          "Virtual CTO services",
+          "Focus on innovations",
+          "Business-Specific Solutions",
+          "Multiple industries",
+          "Streamlining operations",
+          "Reliability, Transparency & Productivity",
+          "Productivity per dollar",
+          "CTO-Level Guidance",
+          "Optimize budgets",
+          "Scale faster",
+          "AI-Assisted, Human-Led Engineering",
+          "Pre-Built Components",
+          "Right Phasing of Product",
+          "Technology Adaptability",
+          "Scalability",
+          "Client Collaboration & Communication",
+          "Rigorous Quality Assurance",
+          "Ongoing Maintenance & Support",
+          "Handling Critical Projects & IP Security",
+          "Direct Access to Decision Makers",
+          "Stability & Strong Team"
+        ],
+        "missing_info": [
+          "Avoid MVP misconceptions",
+          "Legacy Software Modernization"
+        ],
+        "reason": "All 7 critical concepts are fully matched, covering core value propositions like proven track record, innovation, ART partnership, focus on growth, business-specific solutions, reliability, and CTO guidance. Only 2 minor supporting concepts (MVP misconceptions and legacy modernization) are missing, which does not significantly impact the overall quality.",
+        "to_reach_10": "To reach a perfect 10/10, include explicit mention of avoiding MVP misconceptions and legacy software modernization services to fully align with the expected answer.",
+        "coverage_percent": 93.8
+      },
+      "chunk_quality_score": 10,
+      "result_chunk_quality": "PASS",
+      "root_cause": "retrieval_problem",
+      "coverage": null
+    },
+    {
+      "question": "How does Mechsoft support startups in technology management?",
+      "question_type": "single_source",
+      "answer": "Mechsoft supports startups in technology management by acting as a complete tech backbone and virtual CTO, allowing founders to focus on their core business and innovation. Here’s how they do it:\n\n- **Virtual CTO & Tech Leadership:** Instead of hiring an expensive full-time CTO, startups get access to a team of seasoned tech experts who take end-to-end ownership—from ideation to go-to-market. They handle all technical decisions, architecture, scalability, and delivery.\n\n- **Technology Groundwork & Architecture:** Mechsoft takes care of the entire technology groundwork, including technology selection, validating and refining ideas, and planning phases of success. They help avoid common pitfalls like misconceptions about MVPs.\n\n- **Cost Management:** They offer founder-friendly pricing by recommending only what’s essential. If a feature or module isn't needed at a particular stage, they advise against it. They have worked with cash-strapped startups, offering discounted rates and optimized development plans that evolve with funding.\n\n- **Acting as an Extended Team:** Mechsoft becomes an extension of the startup's team, owning technology responsibility like co-founders. They handle team management, risk mitigation, and act as the internal IT department.\n\n- **Crisis Handling & Quality Assurance:** During tech crises, the team works tirelessly to resolve issues. They also ensure quality through manual and automation testing, a step many startups skip in the rush to deliver.\n\n- **Business-Specific Solutions:** They study the startup's industry and competition to deliver tailored solutions that provide a competitive edge, ensuring the technology aligns with business goals.\n\nIn short, Mechsoft handles all the tech complexities so startup founders can focus on their vision, innovation, and growth.",
+      "conversation_id": "conv_YEhFfe6BE6WUJd_k",
+      "sources": [],
+      "status": "success",
+      "expected_answer_scraped": "Mechsoft supports startups in technology management by acting as an affordable, trusted, and reliable tech partner, offering virtual CTO services and CTO-level guidance. This helps startups avoid common misconceptions about MVPs and other tech pitfalls, optimize budgets, and scale faster. Mechsoft handles the technology groundwork and architecture, allowing startups to focus on their innovations. For tough problems or algorithm creation, Mechsoft aims to deliver what may seem impossible. As a software consultancy with extensive experience in custom software product development for startups, Mechsoft assists with technology selection, validating and refining ideas, and planning phases of success. The partnership emphasizes reliability, trust, experience, and quality development that is both timely and affordable.",
+      "expected_answer_chunks": "Mechsoft supports startups in technology management by acting as an affordable, trusted, and reliable tech partner, offering virtual CTO services and CTO-level guidance. This helps startups avoid common misconceptions about MVPs and tech pitfalls, optimize budgets, and scale faster. Mechsoft handles the technology groundwork and architecture, allowing startups to focus on their innovations. They assist with technology selection, validating and refining ideas, and planning phases of success. For tough problems or algorithm creation, Mechsoft aims to deliver on challenging requirements. Their approach emphasizes reliability, trust, experience, and quality development that is both timely and affordable.",
+      "judge_vs_scraped": {
+        "step1_concepts": [
+          {
+            "concept": "affordable tech partner",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "virtual CTO services",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "avoid MVP misconceptions",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "optimize budgets",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "scale faster",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "handle technology groundwork",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "focus on innovations",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "solve tough problems",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "algorithm creation",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "technology selection",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "validate and refine ideas",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "plan phases of success",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "reliability and trust",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "quality development",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "timely and affordable",
+            "importance": "CRITICAL"
+          }
+        ],
+        "step2_matching": [
+          {
+            "concept": "affordable tech partner",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "founder-friendly pricing, discounted rates"
+          },
+          {
+            "concept": "virtual CTO services",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "virtual CTO, tech leadership"
+          },
+          {
+            "concept": "avoid MVP misconceptions",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "avoid common pitfalls like misconceptions about MVPs"
+          },
+          {
+            "concept": "optimize budgets",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "cost management, recommend only essential"
+          },
+          {
+            "concept": "scale faster",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "scalability"
+          },
+          {
+            "concept": "handle technology groundwork",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "technology groundwork and architecture"
+          },
+          {
+            "concept": "focus on innovations",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "focus on their core business and innovation"
+          },
+          {
+            "concept": "solve tough problems",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "crisis handling, tech crises"
+          },
+          {
+            "concept": "algorithm creation",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "technology selection",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "technology selection"
+          },
+          {
+            "concept": "validate and refine ideas",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "validating and refining ideas"
+          },
+          {
+            "concept": "plan phases of success",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "planning phases of success"
+          },
+          {
+            "concept": "reliability and trust",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "reliability implied through extended team and crisis handling"
+          },
+          {
+            "concept": "quality development",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "quality assurance, manual and automation testing"
+          },
+          {
+            "concept": "timely and affordable",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "founder-friendly pricing, discounted rates, optimized plans"
+          }
+        ],
+        "step3_scoring": {
+          "total_critical": 7,
+          "matched_critical": 7,
+          "missed_critical": 0,
+          "total_supporting": 8,
+          "matched_supporting": 7,
+          "missed_supporting": 1,
+          "base_score": 9.75,
+          "modifiers": 0,
+          "final_score": 10
+        },
+        "score": 10,
+        "label": "FULL",
+        "concepts_missing": [
+          "algorithm creation"
+        ],
+        "reasoning": "The actual answer covers all 7 critical concepts (affordable partner, virtual CTO, budget optimization, scaling, groundwork, focus on innovation, reliability/timeliness) and 7 of 8 supporting concepts, missing only 'algorithm creation'. The answer adds extra value with details on crisis handling, extended team, and business-specific solutions, earning a perfect score.",
+        "suggested_improvement": "To reach 10/10, explicitly mention algorithm development or creation as part of the tough problem-solving capability.",
+        "result": "PASS",
+        "key_concepts_expected": [
+          "affordable tech partner",
+          "virtual CTO services",
+          "avoid MVP misconceptions",
+          "optimize budgets",
+          "scale faster",
+          "handle technology groundwork",
+          "focus on innovations",
+          "solve tough problems",
+          "algorithm creation",
+          "technology selection",
+          "validate and refine ideas",
+          "plan phases of success",
+          "reliability and trust",
+          "quality development",
+          "timely and affordable"
+        ],
+        "concepts_covered": [
+          "affordable tech partner",
+          "virtual CTO services",
+          "avoid MVP misconceptions",
+          "optimize budgets",
+          "scale faster",
+          "handle technology groundwork",
+          "focus on innovations",
+          "solve tough problems",
+          "technology selection",
+          "validate and refine ideas",
+          "plan phases of success",
+          "reliability and trust",
+          "quality development",
+          "timely and affordable"
+        ],
+        "missing_info": [
+          "algorithm creation"
+        ],
+        "reason": "The actual answer covers all 7 critical concepts (affordable partner, virtual CTO, budget optimization, scaling, groundwork, focus on innovation, reliability/timeliness) and 7 of 8 supporting concepts, missing only 'algorithm creation'. The answer adds extra value with details on crisis handling, extended team, and business-specific solutions, earning a perfect score.",
+        "to_reach_10": "To reach 10/10, explicitly mention algorithm development or creation as part of the tough problem-solving capability.",
+        "coverage_percent": 93.3
+      },
+      "score_vs_scraped": 10,
+      "result_vs_scraped": "PASS",
+      "judge_vs_chunks": {
+        "step1_concepts": [
+          {
+            "concept": "affordable tech partner",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "virtual CTO services",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "avoid MVP misconceptions",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "optimize budgets",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "scale faster",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "focus on innovations",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "technology selection",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "validate and refine ideas",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "plan phases of success",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "handle tough problems",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "algorithm creation",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "reliability and trust",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "quality development",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "timely and affordable",
+            "importance": "SUPPORTING"
+          }
+        ],
+        "step2_matching": [
+          {
+            "concept": "affordable tech partner",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "founder-friendly pricing, discounted rates, optimized development plans"
+          },
+          {
+            "concept": "virtual CTO services",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "virtual CTO & Tech Leadership"
+          },
+          {
+            "concept": "avoid MVP misconceptions",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "avoid common pitfalls like misconceptions about MVPs"
+          },
+          {
+            "concept": "optimize budgets",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Cost Management, advise against unnecessary features"
+          },
+          {
+            "concept": "scale faster",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "scalability"
+          },
+          {
+            "concept": "focus on innovations",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "focus on their core business and innovation"
+          },
+          {
+            "concept": "technology selection",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "technology selection"
+          },
+          {
+            "concept": "validate and refine ideas",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "validating and refining ideas"
+          },
+          {
+            "concept": "plan phases of success",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "planning phases of success"
+          },
+          {
+            "concept": "handle tough problems",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "Crisis Handling, tech crises"
+          },
+          {
+            "concept": "algorithm creation",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "reliability and trust",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "reliability implied through extended team, crisis handling, quality assurance"
+          },
+          {
+            "concept": "quality development",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "Quality Assurance, manual and automation testing"
+          },
+          {
+            "concept": "timely and affordable",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "timely implied via crisis handling, affordable via cost management"
+          }
+        ],
+        "step3_scoring": {
+          "total_critical": 6,
+          "matched_critical": 6,
+          "missed_critical": 0,
+          "total_supporting": 8,
+          "matched_supporting": 7,
+          "missed_supporting": 1,
+          "base_score": 10,
+          "modifiers": 1,
+          "final_score": 10
+        },
+        "score": 10,
+        "label": "FULL",
+        "concepts_missing": [
+          "algorithm creation"
+        ],
+        "reasoning": "The actual answer covers all critical concepts from the expected answer, including virtual CTO, affordability, focus on innovation, and avoiding MVP misconceptions. It also adds extra value with detailed sections on cost management, extended team, crisis handling, and business-specific solutions, earning a +1 modifier. Only the supporting concept of 'algorithm creation' is missing, but this does not affect the perfect score.",
+        "suggested_improvement": "To reach 10/10, the answer already exceeds expectations; no improvement needed.",
+        "result": "PASS",
+        "key_concepts_expected": [
+          "affordable tech partner",
+          "virtual CTO services",
+          "avoid MVP misconceptions",
+          "optimize budgets",
+          "scale faster",
+          "focus on innovations",
+          "technology selection",
+          "validate and refine ideas",
+          "plan phases of success",
+          "handle tough problems",
+          "algorithm creation",
+          "reliability and trust",
+          "quality development",
+          "timely and affordable"
+        ],
+        "concepts_covered": [
+          "affordable tech partner",
+          "virtual CTO services",
+          "avoid MVP misconceptions",
+          "optimize budgets",
+          "scale faster",
+          "focus on innovations",
+          "technology selection",
+          "validate and refine ideas",
+          "plan phases of success",
+          "handle tough problems",
+          "reliability and trust",
+          "quality development",
+          "timely and affordable"
+        ],
+        "missing_info": [
+          "algorithm creation"
+        ],
+        "reason": "The actual answer covers all critical concepts from the expected answer, including virtual CTO, affordability, focus on innovation, and avoiding MVP misconceptions. It also adds extra value with detailed sections on cost management, extended team, crisis handling, and business-specific solutions, earning a +1 modifier. Only the supporting concept of 'algorithm creation' is missing, but this does not affect the perfect score.",
+        "to_reach_10": "To reach 10/10, the answer already exceeds expectations; no improvement needed.",
+        "coverage_percent": 92.9
+      },
+      "score_vs_chunks": 10,
+      "result_vs_chunks": "PASS",
+      "judge_chunk_quality": {
+        "step1_concepts": [
+          {
+            "concept": "affordable, trusted, reliable tech partner",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "virtual CTO services and guidance",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "avoid MVP misconceptions and tech pitfalls",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "optimize budgets",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "scale faster",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "handle technology groundwork and architecture",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "allow startups to focus on innovations",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "deliver seemingly impossible solutions",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "extensive experience in custom software product development",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "technology selection",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "validating and refining ideas",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "planning phases of success",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "reliability, trust, experience, quality development",
+            "importance": "SUPPORTING"
+          }
+        ],
+        "step2_matching": [
+          {
+            "concept": "affordable, trusted, reliable tech partner",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "affordable, trusted, and reliable tech partner"
+          },
+          {
+            "concept": "virtual CTO services and guidance",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "virtual CTO services and CTO-level guidance"
+          },
+          {
+            "concept": "avoid MVP misconceptions and tech pitfalls",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "avoid common misconceptions about MVPs and tech pitfalls"
+          },
+          {
+            "concept": "optimize budgets",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "optimize budgets"
+          },
+          {
+            "concept": "scale faster",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "scale faster"
+          },
+          {
+            "concept": "handle technology groundwork and architecture",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "handles the technology groundwork and architecture"
+          },
+          {
+            "concept": "allow startups to focus on innovations",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "allowing startups to focus on their innovations"
+          },
+          {
+            "concept": "deliver seemingly impossible solutions",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "deliver on challenging requirements"
+          },
+          {
+            "concept": "extensive experience in custom software product development",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "technology selection",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "technology selection"
+          },
+          {
+            "concept": "validating and refining ideas",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "validating and refining ideas"
+          },
+          {
+            "concept": "planning phases of success",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "planning phases of success"
+          },
+          {
+            "concept": "reliability, trust, experience, quality development",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "reliability, trust, experience, and quality development"
+          }
+        ],
+        "step3_scoring": {
+          "total_critical": 7,
+          "matched_critical": 7,
+          "missed_critical": 0,
+          "total_supporting": 6,
+          "matched_supporting": 5,
+          "missed_supporting": 1,
+          "base_score": 9.67,
+          "modifiers": 0,
+          "final_score": 10
+        },
+        "score": 10,
+        "label": "FULL",
+        "concepts_missing": [
+          "extensive experience in custom software product development"
+        ],
+        "reasoning": "The actual answer covers all 7 critical concepts exactly as in the expected answer, including affordable tech partner, virtual CTO, avoiding MVP misconceptions, budget optimization, scaling, handling groundwork, and focusing on innovations. It also matches 5 of 6 supporting concepts, missing only the explicit mention of 'extensive experience in custom software product development,' which is a minor omission. The base score is 9.67, rounded to 10 with no modifiers applied.",
+        "suggested_improvement": "To reach a perfect 10/10, add a brief mention of Mechsoft's extensive experience in custom software product development for startups, as this reinforces credibility and depth of expertise.",
+        "result": "PASS",
+        "key_concepts_expected": [
+          "affordable, trusted, reliable tech partner",
+          "virtual CTO services and guidance",
+          "avoid MVP misconceptions and tech pitfalls",
+          "optimize budgets",
+          "scale faster",
+          "handle technology groundwork and architecture",
+          "allow startups to focus on innovations",
+          "deliver seemingly impossible solutions",
+          "extensive experience in custom software product development",
+          "technology selection",
+          "validating and refining ideas",
+          "planning phases of success",
+          "reliability, trust, experience, quality development"
+        ],
+        "concepts_covered": [
+          "affordable, trusted, reliable tech partner",
+          "virtual CTO services and guidance",
+          "avoid MVP misconceptions and tech pitfalls",
+          "optimize budgets",
+          "scale faster",
+          "handle technology groundwork and architecture",
+          "allow startups to focus on innovations",
+          "deliver seemingly impossible solutions",
+          "technology selection",
+          "validating and refining ideas",
+          "planning phases of success",
+          "reliability, trust, experience, quality development"
+        ],
+        "missing_info": [
+          "extensive experience in custom software product development"
+        ],
+        "reason": "The actual answer covers all 7 critical concepts exactly as in the expected answer, including affordable tech partner, virtual CTO, avoiding MVP misconceptions, budget optimization, scaling, handling groundwork, and focusing on innovations. It also matches 5 of 6 supporting concepts, missing only the explicit mention of 'extensive experience in custom software product development,' which is a minor omission. The base score is 9.67, rounded to 10 with no modifiers applied.",
+        "to_reach_10": "To reach a perfect 10/10, add a brief mention of Mechsoft's extensive experience in custom software product development for startups, as this reinforces credibility and depth of expertise.",
+        "coverage_percent": 92.3
+      },
+      "chunk_quality_score": 10,
+      "result_chunk_quality": "PASS",
+      "root_cause": "none",
+      "coverage": null
+    },
+    {
+      "question": "What industries does Mechsoft provide custom software solutions for?",
+      "question_type": "single_source",
+      "answer": "Mechsoft provides custom software solutions across multiple industries, including:\n\n- Retail\n- Healthcare\n- Education\n- Food\n- Legal\n- Telecom\n- Fashion\n- And more\n\nThey have powered over 20 industries through product development and delivered 40+ products across 150+ countries.",
+      "conversation_id": "conv_HIYw5M0iBFvwJN_4",
+      "sources": [],
+      "status": "success",
+      "expected_answer_scraped": "Based solely on the provided content, Mechsoft provides custom software solutions for the following industries:\n\n- **Retail:** With over 10 years of experience in multi-country retail chains, they provide solutions like HCM and supplier contracts with complex workflows.\n- **Education:** With over 20 years of experience in the EdTech domain, they have worked on platforms like Math2Shine, online assessment, math engines, and emotional intelligence platforms like Knocean.\n- **Hospitality:** They develop custom booking engines for flights, hotels, cruises, and cars, integrating with Global Distribution Systems (GDS) like World-span and Amadeus to power B2B and B2C travel platforms.\n- **Healthcare:** They build software for homeopathy clinics, hospitals, and laboratory management systems, adapting to compliance, billing, and clinical workflows. Specific products include a homeopathic expert system, clinic management, patient management, and hospital management for government processes.\n- **Logistics:** They provide a platform to build any 3PL (Third-Party Logistics) software, including a flexible and scalable Logistics Management System (LMS) to manage the entire process from order to delivery.\n- **Legal and Compliance:** They offer solutions for case summarization, judgment search, and document reasoning.\n- **Human Resources:** They provide solutions for attendance analytics, predictive performance scoring, and HR co-pilots.",
+      "expected_answer_chunks": "Based solely on the provided content, Mechsoft provides custom software solutions for the following industries:\n\n- **Retail:** They have over 10 years of experience in multi-country retail chains, offering customized solutions like HCM and supplier contracts with complex workflows.\n- **Education:** With over 20 years of experience in the EdTech domain, they have developed products such as Math2Shine, online assessment platforms, math engines, and emotional intelligence platforms like Knocean. They also offer math worksheet generation and management software for School Math, Vedic math, and Abacus speed systems.\n- **Hospitality:** They develop world-class custom booking engines integrated with multiple platforms like GDS for flights, hotels, and cruises, powering both B2B and B2C travel platforms. They have worked with GDS systems such as World-span and Amadeus.\n- **Healthcare:** They build software for homeopathy clinics, hospitals, and laboratory management systems, including a Homeopathic expert system, clinic management, patient management products, and hospital management for specific government processes. Their systems adapt to compliance, billing, and clinical workflows.\n- **Logistics:** They provide a platform to build any 3PL logistics software, featuring a flexible, scalable, and customizable Logistics Management System (LMS) that manages the entire process from order to delivery.",
+      "judge_vs_scraped": {
+        "step1_concepts": [
+          {
+            "concept": "Retail",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Education",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Hospitality",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Healthcare",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Logistics",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Legal and Compliance",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Human Resources",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "10 years retail experience",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "20 years EdTech experience",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Booking engines for travel",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Homeopathy clinic software",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "3PL logistics platform",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Case summarization legal",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "HR analytics and co-pilot",
+            "importance": "SUPPORTING"
+          }
+        ],
+        "step2_matching": [
+          {
+            "concept": "Retail",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Retail"
+          },
+          {
+            "concept": "Education",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Education"
+          },
+          {
+            "concept": "Hospitality",
+            "importance": "CRITICAL",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Healthcare",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Healthcare"
+          },
+          {
+            "concept": "Logistics",
+            "importance": "CRITICAL",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Legal and Compliance",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Legal"
+          },
+          {
+            "concept": "Human Resources",
+            "importance": "CRITICAL",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "10 years retail experience",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "20 years EdTech experience",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Booking engines for travel",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Homeopathy clinic software",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "3PL logistics platform",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Case summarization legal",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "HR analytics and co-pilot",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          }
+        ],
+        "step3_scoring": {
+          "total_critical": 7,
+          "matched_critical": 4,
+          "missed_critical": 3,
+          "total_supporting": 7,
+          "matched_supporting": 0,
+          "missed_supporting": 7,
+          "base_score": 4,
+          "modifiers": 0,
+          "final_score": 4
+        },
+        "score": 4,
+        "label": "PARTIAL",
+        "concepts_missing": [
+          "Hospitality",
+          "Logistics",
+          "Human Resources",
+          "all supporting details"
+        ],
+        "reasoning": "The actual answer correctly lists 4 of the 7 critical industries (Retail, Education, Healthcare, Legal) but misses Hospitality, Logistics, and Human Resources entirely. All supporting details about experience and specific solutions are absent, leading to a base score of 4, which qualifies as PARTIAL.",
+        "suggested_improvement": "Include the missing critical industries (Hospitality, Logistics, Human Resources) and add brief supporting details such as years of experience or specific solution examples to reach full coverage.",
+        "result": "PARTIAL",
+        "key_concepts_expected": [
+          "Retail",
+          "Education",
+          "Hospitality",
+          "Healthcare",
+          "Logistics",
+          "Legal and Compliance",
+          "Human Resources",
+          "10 years retail experience",
+          "20 years EdTech experience",
+          "Booking engines for travel",
+          "Homeopathy clinic software",
+          "3PL logistics platform",
+          "Case summarization legal",
+          "HR analytics and co-pilot"
+        ],
+        "concepts_covered": [
+          "Retail",
+          "Education",
+          "Healthcare",
+          "Legal and Compliance"
+        ],
+        "missing_info": [
+          "Hospitality",
+          "Logistics",
+          "Human Resources",
+          "all supporting details"
+        ],
+        "reason": "The actual answer correctly lists 4 of the 7 critical industries (Retail, Education, Healthcare, Legal) but misses Hospitality, Logistics, and Human Resources entirely. All supporting details about experience and specific solutions are absent, leading to a base score of 4, which qualifies as PARTIAL.",
+        "to_reach_10": "Include the missing critical industries (Hospitality, Logistics, Human Resources) and add brief supporting details such as years of experience or specific solution examples to reach full coverage.",
+        "coverage_percent": 28.6
+      },
+      "score_vs_scraped": 4,
+      "result_vs_scraped": "PARTIAL",
+      "judge_vs_chunks": {
+        "result": "FAIL",
+        "reason": "judge failed",
+        "score": 0,
+        "label": "FAIL",
+        "missing_info": [],
+        "key_concepts_expected": [],
+        "concepts_covered": [],
+        "coverage_percent": 0,
+        "to_reach_10": "",
+        "step1_concepts": [],
+        "step2_matching": [],
+        "step3_scoring": {}
+      },
+      "score_vs_chunks": 0,
+      "result_vs_chunks": "FAIL",
+      "judge_chunk_quality": {
+        "step1_concepts": [
+          {
+            "concept": "Retail",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Education",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Hospitality",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Healthcare",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Logistics",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Legal and Compliance",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Human Resources",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "10 years retail experience",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "20 years EdTech experience",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "GDS integration (World-span, Amadeus)",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Homeopathic expert system",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "3PL logistics platform",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Case summarization",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Attendance analytics",
+            "importance": "SUPPORTING"
+          }
+        ],
+        "step2_matching": [
+          {
+            "concept": "Retail",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Retail"
+          },
+          {
+            "concept": "Education",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Education"
+          },
+          {
+            "concept": "Hospitality",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Hospitality"
+          },
+          {
+            "concept": "Healthcare",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Healthcare"
+          },
+          {
+            "concept": "Logistics",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Logistics"
+          },
+          {
+            "concept": "Legal and Compliance",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Legal and Compliance"
+          },
+          {
+            "concept": "Human Resources",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Human Resources"
+          },
+          {
+            "concept": "10 years retail experience",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "over 10 years of experience in multi-country retail chains"
+          },
+          {
+            "concept": "20 years EdTech experience",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "over 20 years of experience in the EdTech domain"
+          },
+          {
+            "concept": "GDS integration (World-span, Amadeus)",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "GDS systems such as World-span and Amadeus"
+          },
+          {
+            "concept": "Homeopathic expert system",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "Homeopathic expert system"
+          },
+          {
+            "concept": "3PL logistics platform",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "platform to build any 3PL logistics software"
+          },
+          {
+            "concept": "Case summarization",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "case summarization"
+          },
+          {
+            "concept": "Attendance analytics",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "attendance analytics"
+          }
+        ],
+        "step3_scoring": {
+          "total_critical": 7,
+          "matched_critical": 7,
+          "missed_critical": 0,
+          "total_supporting": 7,
+          "matched_supporting": 7,
+          "missed_supporting": 0,
+          "base_score": 10,
+          "modifiers": 1,
+          "final_score": 10
+        },
+        "score": 10,
+        "label": "FULL",
+        "concepts_missing": [],
+        "reasoning": "All critical industries (Retail, Education, Hospitality, Healthcare, Logistics, Legal and Compliance, Human Resources) are fully covered, and all supporting details (experience years, GDS integration, specific products) are matched. The actual answer adds extra value by mentioning math worksheet generation software, which is a relevant elaboration.",
+        "suggested_improvement": "No improvement needed; the answer is comprehensive and exceeds expectations.",
+        "result": "PASS",
+        "key_concepts_expected": [
+          "Retail",
+          "Education",
+          "Hospitality",
+          "Healthcare",
+          "Logistics",
+          "Legal and Compliance",
+          "Human Resources",
+          "10 years retail experience",
+          "20 years EdTech experience",
+          "GDS integration (World-span, Amadeus)",
+          "Homeopathic expert system",
+          "3PL logistics platform",
+          "Case summarization",
+          "Attendance analytics"
+        ],
+        "concepts_covered": [
+          "Retail",
+          "Education",
+          "Hospitality",
+          "Healthcare",
+          "Logistics",
+          "Legal and Compliance",
+          "Human Resources",
+          "10 years retail experience",
+          "20 years EdTech experience",
+          "GDS integration (World-span, Amadeus)",
+          "Homeopathic expert system",
+          "3PL logistics platform",
+          "Case summarization",
+          "Attendance analytics"
+        ],
+        "missing_info": [],
+        "reason": "All critical industries (Retail, Education, Hospitality, Healthcare, Logistics, Legal and Compliance, Human Resources) are fully covered, and all supporting details (experience years, GDS integration, specific products) are matched. The actual answer adds extra value by mentioning math worksheet generation software, which is a relevant elaboration.",
+        "to_reach_10": "No improvement needed; the answer is comprehensive and exceeds expectations.",
+        "coverage_percent": 100.0
+      },
+      "chunk_quality_score": 10,
+      "result_chunk_quality": "PASS",
+      "root_cause": "retrieval_problem",
+      "coverage": null
+    },
+    {
+      "question": "What types of problems does Mechsoft specialize in solving?",
+      "question_type": "single_source",
+      "answer": "Mechsoft specializes in solving complex, mission-critical technology problems that other teams often struggle with or fail to deliver on. Their core focus is on tackling the toughest challenges across industries, particularly in areas where conventional approaches haven't worked.\n\nSpecifically, they solve problems related to:\n\n- **Complex Algorithm and Engine Development:** This includes building algorithms, compilers, parsers, and engines. They have developed their own proprietary scripting language with its own compiler and interpreter, as well as web crawlers and a search engine.\n- **Failed or Stalled Projects:** Mechsoft frequently steps in when a company's existing tech team or vendor has failed to deliver. They take over projects mid-way, assess the situation, reduce risk, and get the project back on track.\n- **Mission-Critical Situations:** They handle tough problems with tight deadlines and complex integrations, acting as \"tech commandos\" to take over and deliver results.\n- **Non-Tech Founder Challenges:** For startup founders without a technical background, Mechsoft solves the problem of tech overwhelm. They act as a virtual CTO and extended IT team, handling all technical decisions, product development, team management, and risk mitigation so the founder can focus on their vision and business growth.\n- **Business Growth and Efficiency:** Their solutions are designed to help businesses grow or save costs, increase efficiency, and create new business models based on data and research.",
+      "conversation_id": "conv_GLKlSwMkooWKvvAv",
+      "sources": [],
+      "status": "success",
+      "expected_answer_scraped": "Based solely on the provided content, Mechsoft specializes in solving the following types of problems:\n\n- **Complex and custom software product development**, particularly for clients who have had unsuccessful experiences with previous teams.\n- **Mission-critical situations** involving tough problems, integrations, and limited time.\n- **Problems that no one else could solve**, where clients have failed to achieve results with other technology partners.\n- **Algorithm development** requiring unconventional, out-of-the-box thinking.\n- **Bad software infrastructure** that causes loss of time or productivity, which they address by connecting software infrastructure using their custom software product development expertise.\n- **Technology groundwork and architecture** for startups, allowing them to focus on their innovations while Mechsoft handles the tech side, including technology selection, idea validation, and planning phases of success.\n- **Legacy and outdated systems**, such as replacing a legacy logistics system with a scalable, automated platform.\n- **Complex workflows**, including supplier contracts with complex workflows for multi-country retail chains, and government document compliance workflows for expat employee management.\n- **Automation of complex workflows**, such as automating complex question translation workflows for an EdTech platform, saving hundreds of man-months.\n- **Leakages in fees collection** from suppliers, addressed through their Supplier Fees Automation Software.\n- **End-to-end logistics operations** through their flexible, scalable, and customizable 3PL logistics platform.\n- **Early detection of academic and emotional gaps** in schools through an AI-augmented education and emotion management platform.\n- **Lead management, follow-ups, and communication** for growing businesses with a budget-friendly CRM.\n- **Clinic and small hospital management**, including patient case records, OPD management, prescriptions, and patient billing.\n- **Custom AI development and enterprise-grade artificial intelligence software development**, including building intelligent systems, enhancing existing infrastructure, and delivering measurable outcomes.\n- **Agentic AI and workflow automation**, designing systems that can evaluate inputs, follow defined rules, coordinate multiple steps, and take controlled actions across applications.\n- **AI infrastructure optimization and rescue**, for businesses struggling with high operating costs, poor performance, or unmanaged infrastructure in their existing AI solutions.\n- **AI consultation and strategy**, helping organizations identify business processes where AI can create meaningful improvements and guiding them through proof of concept, pilot, and production stages.",
+      "expected_answer_chunks": "Based solely on the provided source content, Mechsoft specializes in solving the following types of problems:\n\n- **Complex & Custom Software Product Development:** They enjoy challenges where previous teams have \"burnt hands,\" and they handle complex products like interpreters, scripting languages, compilers, and search engines.\n- **Mission-Critical Situations:** They take over tough problems involving integrations and limited time.\n- **Unsolvable Problems:** They specialize in problems \"no one could solve\" and situations where clients have \"failed in achieving results with technology partners.\"\n- **Algorithm Development:** They focus on unconventional, out-of-the-box thinking and algorithm development.\n- **Bad Software Infrastructure:** They address issues of lost time or productivity caused by bad software infrastructure, connecting it with their \"intellect blocks.\"\n- **Startup Technology Pitfalls:** They help startups avoid misconceptions of MVPs and tech pitfalls, handling the technology groundwork and architecture so founders can focus on innovation.\n- **Technology Selection and Validation:** They assist in technology selection, validating and refining ideas, and planning phases of success.\n- **Business-Specific Needs:** They deliver tailored solutions across multiple industries (Retail, Healthcare, Education, Food, Legal, Telecom, Fashion, etc.) to streamline operations, improve user experience, and provide a competitive edge.\n- **AI Adoption and Implementation:** They help organizations explore, build, and optimize custom AI development, including identifying the right AI/ML solutions and enhancing existing infrastructure.\n- **Agentic AI and Workflow Automation:** They design agent-based systems for intelligent automation, handling multi-step workflows, dependencies, and validation layers to ensure accuracy and control.\n- **AI Product Development:** They design and develop AI/ML solutions, including agent-based automation, domain-specific chatbots, prediction models, decision engines, RAG systems, and custom LLM solutions.\n- **AI Strategy and Consultation:** They help businesses identify where AI can deliver tangible results, define implementation roadmaps, and guide projects through proof of concept to production.\n- **AI Infrastructure Optimization and Rescue:** They audit, stabilize, and optimize existing AI solutions that suffer from high operating costs, poor performance, or unmanaged infrastructure.\n- **Legacy Software Modernization:** They address problems caused by outdated software infrastructure that hinders productivity.\n- **Domain-Specific Challenges:**\n    - **Retail:** Customizing and implementing solutions like HCM and supplier contracts with complex workflows for multi-country retail chains.\n    - **Education:** Developing EdTech platforms like online assessment, math engines, and emotional intelligence platforms.\n    - **Hospitality:** Developing world-class booking engines integrating with GDS for flights, hotels, and cruises, powering B2B and B2C travel platforms.\n    - **Healthcare:** Building systems for homeopathy clinics, hospitals, and laboratory management that adapt to compliance, billing, and clinical workflows.\n    - **Logistics:** Building any 3PL logistics software with a flexible, scalable, and customizable Logistics Management System (LMS) platform.\n- **Cost and Productivity Issues:** They solve problems related to productivity per dollar spent, offering reliability, transparency, and quality as an outsourcing partner.",
+      "judge_vs_scraped": {
+        "step1_concepts": [
+          {
+            "concept": "Complex custom software development",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Mission-critical situations",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Problems no one else could solve",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Algorithm development",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Bad software infrastructure",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Technology groundwork for startups",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Legacy and outdated systems",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Complex workflows",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Automation of complex workflows",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Leakages in fees collection",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "End-to-end logistics operations",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Early detection academic emotional gaps",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Lead management follow-ups communication",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Clinic small hospital management",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Custom AI development",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Agentic AI workflow automation",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "AI infrastructure optimization rescue",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "AI consultation strategy",
+            "importance": "SUPPORTING"
+          }
+        ],
+        "step2_matching": [
+          {
+            "concept": "Complex custom software development",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "complex algorithm and engine development, failed projects"
+          },
+          {
+            "concept": "Mission-critical situations",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "mission-critical situations, tight deadlines, complex integrations"
+          },
+          {
+            "concept": "Problems no one else could solve",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "problems other teams struggle with or fail to deliver on"
+          },
+          {
+            "concept": "Algorithm development",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "complex algorithm and engine development"
+          },
+          {
+            "concept": "Bad software infrastructure",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Technology groundwork for startups",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "non-tech founder challenges, virtual CTO, tech decisions"
+          },
+          {
+            "concept": "Legacy and outdated systems",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Complex workflows",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Automation of complex workflows",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Leakages in fees collection",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "End-to-end logistics operations",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Early detection academic emotional gaps",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Lead management follow-ups communication",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Clinic small hospital management",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Custom AI development",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Agentic AI workflow automation",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "AI infrastructure optimization rescue",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "AI consultation strategy",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          }
+        ],
+        "step3_scoring": {
+          "total_critical": 4,
+          "matched_critical": 4,
+          "missed_critical": 0,
+          "total_supporting": 14,
+          "matched_supporting": 1,
+          "missed_supporting": 13,
+          "base_score": 8.14,
+          "modifiers": 0,
+          "final_score": 8
+        },
+        "score": 8,
+        "label": "FULL",
+        "concepts_missing": [
+          "Bad software infrastructure",
+          "Legacy and outdated systems",
+          "Complex workflows",
+          "Automation of complex workflows",
+          "Leakages in fees collection",
+          "End-to-end logistics operations",
+          "Early detection academic emotional gaps",
+          "Lead management follow-ups communication",
+          "Clinic small hospital management",
+          "Custom AI development",
+          "Agentic AI workflow automation",
+          "AI infrastructure optimization rescue",
+          "AI consultation strategy"
+        ],
+        "reasoning": "The actual answer covers all 4 critical concepts (complex custom development, mission-critical situations, unsolvable problems, startup tech groundwork) with strong paraphrases, earning a high base score. However, it misses 13 of 14 supporting concepts, such as specific industry examples and AI services, which prevents a perfect score.",
+        "suggested_improvement": "To reach 10/10, include specific examples like legacy system replacement, workflow automation, and AI services (custom AI, agentic AI, AI infrastructure, AI consultation) to match the breadth of the expected answer.",
+        "result": "PASS",
+        "key_concepts_expected": [
+          "Complex custom software development",
+          "Mission-critical situations",
+          "Problems no one else could solve",
+          "Algorithm development",
+          "Bad software infrastructure",
+          "Technology groundwork for startups",
+          "Legacy and outdated systems",
+          "Complex workflows",
+          "Automation of complex workflows",
+          "Leakages in fees collection",
+          "End-to-end logistics operations",
+          "Early detection academic emotional gaps",
+          "Lead management follow-ups communication",
+          "Clinic small hospital management",
+          "Custom AI development",
+          "Agentic AI workflow automation",
+          "AI infrastructure optimization rescue",
+          "AI consultation strategy"
+        ],
+        "concepts_covered": [
+          "Complex custom software development",
+          "Mission-critical situations",
+          "Problems no one else could solve",
+          "Algorithm development",
+          "Technology groundwork for startups"
+        ],
+        "missing_info": [
+          "Bad software infrastructure",
+          "Legacy and outdated systems",
+          "Complex workflows",
+          "Automation of complex workflows",
+          "Leakages in fees collection",
+          "End-to-end logistics operations",
+          "Early detection academic emotional gaps",
+          "Lead management follow-ups communication",
+          "Clinic small hospital management",
+          "Custom AI development",
+          "Agentic AI workflow automation",
+          "AI infrastructure optimization rescue",
+          "AI consultation strategy"
+        ],
+        "reason": "The actual answer covers all 4 critical concepts (complex custom development, mission-critical situations, unsolvable problems, startup tech groundwork) with strong paraphrases, earning a high base score. However, it misses 13 of 14 supporting concepts, such as specific industry examples and AI services, which prevents a perfect score.",
+        "to_reach_10": "To reach 10/10, include specific examples like legacy system replacement, workflow automation, and AI services (custom AI, agentic AI, AI infrastructure, AI consultation) to match the breadth of the expected answer.",
+        "coverage_percent": 27.8
+      },
+      "score_vs_scraped": 8,
+      "result_vs_scraped": "PASS",
+      "judge_vs_chunks": {
+        "result": "FAIL",
+        "reason": "judge failed",
+        "score": 0,
+        "label": "FAIL",
+        "missing_info": [],
+        "key_concepts_expected": [],
+        "concepts_covered": [],
+        "coverage_percent": 0,
+        "to_reach_10": "",
+        "step1_concepts": [],
+        "step2_matching": [],
+        "step3_scoring": {}
+      },
+      "score_vs_chunks": 0,
+      "result_vs_chunks": "FAIL",
+      "judge_chunk_quality": {
+        "step1_concepts": [
+          {
+            "concept": "Complex custom software development",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Mission-critical situations",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Problems no one else could solve",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Algorithm development",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Bad software infrastructure",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Technology groundwork for startups",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Legacy and outdated systems",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Complex workflows",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Automation of complex workflows",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Leakages in fees collection",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "End-to-end logistics operations",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Early detection academic emotional gaps",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Lead management follow-ups communication",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Clinic small hospital management",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "Custom AI development",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "Agentic AI workflow automation",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "AI infrastructure optimization rescue",
+            "importance": "SUPPORTING"
+          },
+          {
+            "concept": "AI consultation strategy",
+            "importance": "SUPPORTING"
+          }
+        ],
+        "step2_matching": [
+          {
+            "concept": "Complex custom software development",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Complex & Custom Software Product Development"
+          },
+          {
+            "concept": "Mission-critical situations",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Mission-Critical Situations"
+          },
+          {
+            "concept": "Problems no one else could solve",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Unsolvable Problems"
+          },
+          {
+            "concept": "Algorithm development",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "Algorithm Development"
+          },
+          {
+            "concept": "Bad software infrastructure",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Bad Software Infrastructure"
+          },
+          {
+            "concept": "Technology groundwork for startups",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "Startup Technology Pitfalls"
+          },
+          {
+            "concept": "Legacy and outdated systems",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "Legacy Software Modernization"
+          },
+          {
+            "concept": "Complex workflows",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "supplier contracts with complex workflows"
+          },
+          {
+            "concept": "Automation of complex workflows",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "Agentic AI and Workflow Automation"
+          },
+          {
+            "concept": "Leakages in fees collection",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "End-to-end logistics operations",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "Logistics Management System (LMS) platform"
+          },
+          {
+            "concept": "Early detection academic emotional gaps",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "emotional intelligence platforms"
+          },
+          {
+            "concept": "Lead management follow-ups communication",
+            "importance": "SUPPORTING",
+            "matched": false,
+            "found_as": null
+          },
+          {
+            "concept": "Clinic small hospital management",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "Healthcare: Building systems for homeopathy clinics, hospitals"
+          },
+          {
+            "concept": "Custom AI development",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "AI Adoption and Implementation"
+          },
+          {
+            "concept": "Agentic AI workflow automation",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "Agentic AI and Workflow Automation"
+          },
+          {
+            "concept": "AI infrastructure optimization rescue",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "AI Infrastructure Optimization and Rescue"
+          },
+          {
+            "concept": "AI consultation strategy",
+            "importance": "SUPPORTING",
+            "matched": true,
+            "found_as": "AI Strategy and Consultation"
+          }
+        ],
+        "step3_scoring": {
+          "total_critical": 6,
+          "matched_critical": 6,
+          "missed_critical": 0,
+          "total_supporting": 12,
+          "matched_supporting": 10,
+          "missed_supporting": 2,
+          "base_score": 10,
+          "modifiers": 0,
+          "final_score": 10
+        },
+        "score": 10,
+        "label": "FULL",
+        "concepts_missing": [
+          "Leakages in fees collection",
+          "Lead management follow-ups communication"
+        ],
+        "reasoning": "All 6 critical concepts are fully matched, covering core value propositions like complex development, mission-critical problems, and AI solutions. Only 2 minor supporting concepts (fees leakage and lead management) are missing, which does not significantly impact the overall quality.",
+        "suggested_improvement": "To reach 10/10, include specific mentions of Supplier Fees Automation Software and budget-friendly CRM for lead management to cover all supporting details.",
+        "result": "PASS",
+        "key_concepts_expected": [
+          "Complex custom software development",
+          "Mission-critical situations",
+          "Problems no one else could solve",
+          "Algorithm development",
+          "Bad software infrastructure",
+          "Technology groundwork for startups",
+          "Legacy and outdated systems",
+          "Complex workflows",
+          "Automation of complex workflows",
+          "Leakages in fees collection",
+          "End-to-end logistics operations",
+          "Early detection academic emotional gaps",
+          "Lead management follow-ups communication",
+          "Clinic small hospital management",
+          "Custom AI development",
+          "Agentic AI workflow automation",
+          "AI infrastructure optimization rescue",
+          "AI consultation strategy"
+        ],
+        "concepts_covered": [
+          "Complex custom software development",
+          "Mission-critical situations",
+          "Problems no one else could solve",
+          "Algorithm development",
+          "Bad software infrastructure",
+          "Technology groundwork for startups",
+          "Legacy and outdated systems",
+          "Complex workflows",
+          "Automation of complex workflows",
+          "End-to-end logistics operations",
+          "Early detection academic emotional gaps",
+          "Clinic small hospital management",
+          "Custom AI development",
+          "Agentic AI workflow automation",
+          "AI infrastructure optimization rescue",
+          "AI consultation strategy"
+        ],
+        "missing_info": [
+          "Leakages in fees collection",
+          "Lead management follow-ups communication"
+        ],
+        "reason": "All 6 critical concepts are fully matched, covering core value propositions like complex development, mission-critical problems, and AI solutions. Only 2 minor supporting concepts (fees leakage and lead management) are missing, which does not significantly impact the overall quality.",
+        "to_reach_10": "To reach 10/10, include specific mentions of Supplier Fees Automation Software and budget-friendly CRM for lead management to cover all supporting details.",
+        "coverage_percent": 88.9
+      },
+      "chunk_quality_score": 10,
+      "result_chunk_quality": "PASS",
+      "root_cause": "retrieval_problem",
+      "coverage": null
+    },
+    {
+      "question": "What kind of support does Mechsoft offer for technology and business emergencies?",
+      "question_type": "single_source",
+      "answer": "Mechsoft provides the following support for technology and business emergencies:\n\n- **24/7 Assistance**: Round-the-clock help is available for both tech and business emergencies.\n- **Crisis Management**: For tech crises, the team works tirelessly, treating the situation as if it were their own startup, to resolve the issue.\n- **Mission-Critical Support**: For tough problems, integrations, or tight deadlines, their \"tech commandos\" take over to handle the situation.\n- **End-to-End Management**: They manage support, upgrades, and security to address emergencies comprehensively.",
+      "conversation_id": "conv_2jkglJ1lubr_fJ1k",
+      "sources": [],
+      "status": "success",
+      "expected_answer_scraped": "Mechsoft offers 24/7 assistance during both technology and business emergencies.",
+      "expected_answer_chunks": "Mechsoft offers 24/7 assistance during both technology and business emergencies. This support is part of their role as a trusted technology partner, where they handle support, upgrades, and security end-to-end, allowing you to focus on growth. Additionally, their ongoing maintenance and support services include continuous updates, bug fixes, improvements, and domain-specific enhancements, backed by a team that built your product and understands it inside out. They also implement shadow resource planning—parallel team members familiar with your product—to ensure continuity and reliable support at all times.",
+      "judge_vs_scraped": {
+        "step1_concepts": [
+          {
+            "concept": "24/7 assistance",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "technology emergencies",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "business emergencies",
+            "importance": "CRITICAL"
+          }
+        ],
+        "step2_matching": [
+          {
+            "concept": "24/7 assistance",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "24/7 Assistance: Round-the-clock help"
+          },
+          {
+            "concept": "technology emergencies",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "tech emergencies"
+          },
+          {
+            "concept": "business emergencies",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "business emergencies"
+          }
+        ],
+        "step3_scoring": {
+          "total_critical": 3,
+          "matched_critical": 3,
+          "missed_critical": 0,
+          "total_supporting": 0,
+          "matched_supporting": 0,
+          "missed_supporting": 0,
+          "base_score": 10,
+          "modifiers": 1,
+          "final_score": 10
+        },
+        "score": 10,
+        "label": "FULL",
+        "concepts_missing": [],
+        "reasoning": "The actual answer covers all critical concepts from the expected answer (24/7 assistance for both technology and business emergencies) and adds extra valuable details like crisis management, mission-critical support, and end-to-end management, which enhance the response without contradicting it.",
+        "suggested_improvement": "No improvement needed; the answer already exceeds expectations with comprehensive detail.",
+        "result": "PASS",
+        "key_concepts_expected": [
+          "24/7 assistance",
+          "technology emergencies",
+          "business emergencies"
+        ],
+        "concepts_covered": [
+          "24/7 assistance",
+          "technology emergencies",
+          "business emergencies"
+        ],
+        "missing_info": [],
+        "reason": "The actual answer covers all critical concepts from the expected answer (24/7 assistance for both technology and business emergencies) and adds extra valuable details like crisis management, mission-critical support, and end-to-end management, which enhance the response without contradicting it.",
+        "to_reach_10": "No improvement needed; the answer already exceeds expectations with comprehensive detail.",
+        "coverage_percent": 100.0
+      },
+      "score_vs_scraped": 10,
+      "result_vs_scraped": "PASS",
+      "judge_vs_chunks": {
+        "result": "FAIL",
+        "reason": "judge failed",
+        "score": 0,
+        "label": "FAIL",
+        "missing_info": [],
+        "key_concepts_expected": [],
+        "concepts_covered": [],
+        "coverage_percent": 0,
+        "to_reach_10": "",
+        "step1_concepts": [],
+        "step2_matching": [],
+        "step3_scoring": {}
+      },
+      "score_vs_chunks": 0,
+      "result_vs_chunks": "FAIL",
+      "judge_chunk_quality": {
+        "step1_concepts": [
+          {
+            "concept": "24/7 assistance",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "technology emergencies",
+            "importance": "CRITICAL"
+          },
+          {
+            "concept": "business emergencies",
+            "importance": "CRITICAL"
+          }
+        ],
+        "step2_matching": [
+          {
+            "concept": "24/7 assistance",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "24/7 assistance"
+          },
+          {
+            "concept": "technology emergencies",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "technology emergencies"
+          },
+          {
+            "concept": "business emergencies",
+            "importance": "CRITICAL",
+            "matched": true,
+            "found_as": "business emergencies"
+          }
+        ],
+        "step3_scoring": {
+          "total_critical": 3,
+          "matched_critical": 3,
+          "missed_critical": 0,
+          "total_supporting": 0,
+          "matched_supporting": 0,
+          "missed_supporting": 0,
+          "base_score": 10,
+          "modifiers": 1,
+          "final_score": 10
+        },
+        "score": 10,
+        "label": "FULL",
+        "concepts_missing": [],
+        "reasoning": "The actual answer directly matches all critical concepts from the expected answer, including 24/7 assistance for both technology and business emergencies. It also adds valuable extra context about being a trusted technology partner, end-to-end support, and shadow resource planning, which enhances the response without any errors or vagueness.",
+        "suggested_improvement": "No improvement needed; the answer fully covers the expected concepts and provides additional valuable details.",
+        "result": "PASS",
+        "key_concepts_expected": [
+          "24/7 assistance",
+          "technology emergencies",
+          "business emergencies"
+        ],
+        "concepts_covered": [
+          "24/7 assistance",
+          "technology emergencies",
+          "business emergencies"
+        ],
+        "missing_info": [],
+        "reason": "The actual answer directly matches all critical concepts from the expected answer, including 24/7 assistance for both technology and business emergencies. It also adds valuable extra context about being a trusted technology partner, end-to-end support, and shadow resource planning, which enhances the response without any errors or vagueness.",
+        "to_reach_10": "No improvement needed; the answer fully covers the expected concepts and provides additional valuable details.",
+        "coverage_percent": 100.0
+      },
+      "chunk_quality_score": 10,
+      "result_chunk_quality": "PASS",
+      "root_cause": "retrieval_problem",
+      "coverage": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "total": 5,
+  "vs_scraped": {
+    "passed": 3,
+    "partial": 1,
+    "failed": 1
+  },
+  "vs_chunks": {
+    "passed": 1,
+    "partial": 0,
+    "failed": 4
+  },
+  "chunk_quality": {
+    "passed": 5,
+    "partial": 0,
+    "failed": 0
+  }
+}

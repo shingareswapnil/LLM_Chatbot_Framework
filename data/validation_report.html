@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validation Report</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0; padding: 20px; background: #f8f9fa; color: #333; }
+    h1   { color: #333; border-bottom: 3px solid #007bff; padding-bottom: 10px; }
+    .summary-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin: 20px 0; }
+    .card { background: white; border-radius: 8px; padding: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    .card h3 { margin: 0 0 10px; font-size: 0.9em; color: #666; text-transform: uppercase; letter-spacing: 0.05em; }
+    .card .stat { display: flex; justify-content: space-between; margin: 4px 0; font-size: 0.9em; }
+    .pass { color: #28a745; font-weight: bold; }
+    .partial { color: #ffc107; font-weight: bold; }
+    .fail { color: #dc3545; font-weight: bold; }
+    .table-wrapper { overflow-x: auto; margin-top: 20px; }
+    table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    th { background: #343a40; color: white; padding: 10px 8px; text-align: left; font-size: 0.85em; white-space: nowrap; }
+    td { padding: 10px 8px; border-bottom: 1px solid #dee2e6; font-size: 0.82em; vertical-align: top; word-wrap: break-word; max-width: 200px; }
+    tr:hover td { background: #f1f3f5; }
+    tr:last-child td { border-bottom: none; }
+    .legend { margin: 15px 0; font-size: 0.85em; color: #666; }
+    .legend span { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: middle; margin-right: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Chatbot Validation Report</h1>
+
+  <div class="summary-grid">
+    <div class="card">
+      <h3>Total Questions</h3>
+      <div style="font-size:2em;font-weight:bold;color:#007bff;">5</div>
+    </div>
+    <div class="card">
+      <h3>vs Scraped Data</h3>
+      <div class="stat"><span>Passed</span><span class="pass">3</span></div>
+      <div class="stat"><span>Partial</span><span class="partial">1</span></div>
+      <div class="stat"><span>Failed</span><span class="fail">1</span></div>
+    </div>
+    <div class="card">
+      <h3>vs Chunk Pipeline</h3>
+      <div class="stat"><span>Passed</span><span class="pass">1</span></div>
+      <div class="stat"><span>Partial</span><span class="partial">0</span></div>
+      <div class="stat"><span>Failed</span><span class="fail">4</span></div>
+    </div>
+    <div class="card">
+      <h3>Chunk Quality</h3>
+      <div class="stat"><span>Good (≥8)</span><span class="pass">5</span></div>
+      <div class="stat"><span>Partial (4–7)</span><span class="partial">0</span></div>
+      <div class="stat"><span>Poor (≤3)</span><span class="fail">0</span></div>
+    </div>
+  </div>
+
+  <div class="legend">
+    Score colours: &nbsp;
+    <span style="background:#d4edda;"></span> 8–10 (PASS) &nbsp;
+    <span style="background:#fff3cd;"></span> 4–7 (PARTIAL) &nbsp;
+    <span style="background:#f8d7da;"></span> 0–3 (FAIL)
+  </div>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Question</th>
+          <th>Actual Answer (API)</th>
+          <th>Expected Answer from Scraped Data</th>
+          <th>Expected Answer from Chunks</th>
+          <th>Chatbot API score VS Scraped Data</th>
+          <th>Chatbot API score VS Chunks</th>
+          <!-- <th>Chunk Quality Score</th> -->
+          <!-- <th>Root Cause</th> -->
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td style="width:5%;text-align:center;color:#6c757d;font-size:0.8em;">#1<br><small>single_source</small></td>
+          <td style="width:14%;"><strong>What are the main reasons to choose Mechsoft for software product development?</strong></td>
+          <td style="width:14%;">Here are the main reasons to choose Mechsoft for software product development:
+
+1. **Innovative &amp; Custom Solutions** – Mechsoft specializes in complex and custom software product development, especially for problems others couldn't solve. They use unconventional, out-of-the-box thinking and algorithm development to tackle mission-critical situations, tough integrations, and limited timelines.
+
+2. **Proven Track Record &amp; Experience** – With 28+ years of experience, they have designed, architected, and delivered over 40 products. They have 29+ years of trusted client relationships and have served 150+ countries across 20+ industries.
+
+3. **Business-Specific Expertise** – They act as a trusted technology partner who understands your specific business needs. They study your competition and tech trends to keep you ahead, manage support, upgrades, and security end-to-end, and offer 24/7 assistance during emergencies.
+
+4. **Productivity per Dollar (Not Just Low Cost)** – Mechsoft focuses on productivity per dollar spent, not just low hourly rates. They use reusable components, proven frameworks, and cross-domain expertise to ensure high efficiency, faster delivery, and maximum ROI.
+
+5. **Stability &amp; Long-Term Relationships** – They have 13+ years of trusted relationships with clients, ensuring reliability and quality. Their low attrition rate (employees serving 5-15 years) provides stability and deep understanding of client businesses.
+
+6. **Accelerated Development with Ready Modules** – Having built dozens of product components, they bring reliability and speed using proven assets like IntelliBlocks, Rule Engine, Search Engine, Compilers, and Scripting Languages, saving time and effort.
+
+7. **Startup Tech Mentoring** – For startups, Mechsoft acts as a virtual CTO, helping with technology selection, validating and refining ideas, and planning phases of success. They help non-tech founders focus on their innovation while handling all technology groundwork and architecture.</td>
+          <td style="width:14%;">Based solely on the provided content, the main reasons to choose Mechsoft for software product development are:
+
+- **Proven Track Record &amp; Experience:** Mechsoft has 28+ years of product development experience, 13+ years of trusted client relationships, and has successfully implemented 40+ enterprise products across the globe. They have developed their own products as well as products for large enterprises and startups.
+- **Innovation &amp; Complex Problem Solving:** They have a proven track record of innovating for real tangible benefits, using unconventional out-of-the-box thinking and algorithm development. They enjoy complex and custom software product development challenges, including mission-critical situations, tough problems, and integrations. They have developed web crawlers, their own search engine, rule engines, interpreters, compilers, and scripting languages.
+- **Affordable, Trusted, Reliable Tech Partner (ART):** They position themselves as an ideal tech partner, especially for startups, offering virtual CTO services. They help avoid misconceptions of MVP and tech pitfalls, allowing clients to focus on their innovations while Mechsoft handles the technology groundwork and architecture.
+- **Business-Specific Solutions:** They are a trusted technology partner who understands business needs, delivering custom solutions across multiple industries including Retail, Healthcare, Education, Food, Legal, Telecom, and Fashion. They focus on streamlining operations, superior user experience, and delivering a competitive edge through domain-specific insights.
+- **Reliability, Transparency &amp; Productivity:** They are trusted by clients for 10+ years as an outsourcing partner, offering reliability, transparency, quality, and most importantly, productivity per dollar spent. They focus on value through productivity, combining reusable components and efficient development for the best ROI.
+- **CTO-Level Guidance:** They provide strategic software development for startups with CTO-level guidance, designed to avoid pitfalls, optimize budgets, and scale faster.
+- **Legacy Software Modernization:** They can help businesses that are losing time or productivity due to bad software infrastructure by connecting their software infrastructure with Mechsoft’s expertise and intellect blocks.
+- **AI-Assisted, Human-Led Engineering:** They use AI to accelerate execution and reduce repetitive effort, but architectural decisions, business rules, and security models remain fully human-led and accountable.
+- **Accelerated Development with Pre-Built Components:** They utilize readily available modules and pre-built components, such as IntelliBlocks, Rule Engine, Search Engine, Compilers, and Scripting Languages, to speed up delivery without compromising quality.
+- **Right Phasing of the Product:** Their experience helps plan product phases strategically, getting the first version out quickly while showcasing something new and extraordinary, going beyond a typical MVP.
+- **Technology Adaptability:** They have worked on all the latest software development technologies, from AI and React to cloud-native stacks, and can adapt to any new technology in record time.
+- **Scalability:** They design scalable architectures and strategies for expansion, allowing products to seamlessly handle growing user bases and changing market dynamics.
+- **Client Collaboration &amp; Communication:** They establish strong communication protocols from the beginning, involving clients at every stage—planning, development, UAT, and deployment—to minimize risks and ensure smoother delivery.
+- **Rigorous Quality Assurance:** Their QA team ensures rigorous testing across all stages, including multi-platform testing, stress/load testing, vulnerability/security testing (VAPT), automation testing, and AI-enhanced testing processes.
+- **Ongoing Maintenance &amp; Support:** They provide continuous updates, bug fixes, improvements, and domain-specific enhancements. They implement shadow resource planning to ensure continuity and reliable support.
+- **Handling Critical Projects &amp; IP Security:** They deliver structured execution, full ownership, and consistent quality for business-critical projects. They are trusted with IP and confidentiality due to ethical practices and secure development environments.
+- **Direct Access to Decision Makers:** They offer direct communication with management and senior technical experts, setting them apart from many large software development outsourcing companies.
+- **Stability &amp; Strong Team:** With over 28 years of experience and a low attrition rate (employees serving 5-15 years), they ensure reliability and long-standing expertise. Their strong HR team uses a rigorous selection process to find top talent and builds shadow resources for continuity.</td>
+          <td style="width:14%;">Based solely on the provided content, the main reasons to choose Mechsoft for software product development are:
+
+- **Proven Track Record &amp; Experience:** Mechsoft has over 28 years of product development experience, with 29+ years of trusted client relationships. They have successfully designed, architected, and delivered 40+ products, serving 150+ countries and powering 20+ industries. They have done custom software product development for large enterprises, startups, and for their own products.
+
+- **Innovation &amp; Complex Problem Solving:** Mechsoft specializes in unconventional, out-of-the-box thinking and algorithm development. They enjoy complex and custom software product development challenges, especially those where previous teams have failed. They have developed their own web crawlers, search engine, rule engines, compilers, scripting languages, and breakthrough technologies. They guarantee innovative solutions and ideas for any business case.
+
+- **Focus on Business Value &amp; Growth:** Mechsoft acts as a trusted technology partner who understands your business. They handle the technology groundwork and architecture so you can focus on your innovations and growth. They study your competition and tech trends to keep you ahead, and they manage support, upgrades, and security end-to-end. Their goal is to contribute significantly to your business through growth, cost savings, increased efficiency, and new business models.
+
+- **Reliability, Trust, &amp; Long-Term Partnership:** Mechsoft is described as an Affordable, Trusted, Reliable Tech Partner (ART). They are trusted with IP and confidentiality, known for ethical practices and secure development environments. They have 13+ years of trusted client relationships and a low attrition rate, with employees serving 5-15 years, ensuring continuity and accumulated expertise for your product.
+
+- **Strategic &amp; Quality-Focused Development:** They provide CTO-level guidance for startups to avoid pitfalls, optimize budgets, and scale faster. Their approach includes smart phasing of the product to get the first version out quickly while showcasing real value and differentiation. They design scalable architectures for expansion and emphasize rigorous quality assurance, including stress, load, vulnerability, and security testing.
+
+- **Accelerated &amp; Efficient Development:** Mechsoft utilizes pre-built components and ready modules (like IntelliBlocks, Rule Engine, Search Engine) to speed up delivery without compromising quality. They focus on productivity per dollar, combining reusable components with efficient development for the best ROI. They also use AI to accelerate execution by reducing repetitive effort in analysis, validation, and testing.
+
+- **Domain Expertise &amp; Adaptability:** Their team can dive into any domain, ensuring software products fit perfectly with business objectives and industry processes. They have built tailored solutions across industries like Retail, Healthcare, Education, Food, Legal, Telecom, and Fashion. They have worked on all the latest technologies (AI, React, cloud-native stacks) and can adapt to new technology in record time.
+
+- **Client Collaboration &amp; Support:** Mechsoft establishes strong communication protocols from the beginning, involving clients at every stage (planning, development, UAT, deployment). They offer direct access to decision makers and senior technical experts. They provide 24/7 assistance during tech and business emergencies, continuous updates, bug fixes, and shadow resource planning for reliable ongoing support.</td>
+          <td style="width:8%;background:#f8d7da;text-align:center;">
+            <strong>0/10</strong><br><span style="background:#dc3545;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">FAIL</span>
+          </td>
+          <td style="width:8%;background:#f8d7da;text-align:center;">
+            <strong>0/10</strong><br><span style="background:#dc3545;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">FAIL</span>
+          </td>
+          <!-- <td style="width:8%;background:#d4edda;text-align:center;">
+            <strong>10/10</strong><br><span style="background:#28a745;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">PASS</span>
+          </td>
+          <td style="width:15%;text-align:center;"><span style="background:#dc3545;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">Retrieval Problem</span></td> -->
+        </tr>
+        <tr>
+          <td style="width:5%;text-align:center;color:#6c757d;font-size:0.8em;">#2<br><small>single_source</small></td>
+          <td style="width:14%;"><strong>How does Mechsoft support startups in technology management?</strong></td>
+          <td style="width:14%;">Mechsoft supports startups in technology management by acting as a complete tech backbone and virtual CTO, allowing founders to focus on their core business and innovation. Here’s how they do it:
+
+- **Virtual CTO &amp; Tech Leadership:** Instead of hiring an expensive full-time CTO, startups get access to a team of seasoned tech experts who take end-to-end ownership—from ideation to go-to-market. They handle all technical decisions, architecture, scalability, and delivery.
+
+- **Technology Groundwork &amp; Architecture:** Mechsoft takes care of the entire technology groundwork, including technology selection, validating and refining ideas, and planning phases of success. They help avoid common pitfalls like misconceptions about MVPs.
+
+- **Cost Management:** They offer founder-friendly pricing by recommending only what’s essential. If a feature or module isn't needed at a particular stage, they advise against it. They have worked with cash-strapped startups, offering discounted rates and optimized development plans that evolve with funding.
+
+- **Acting as an Extended Team:** Mechsoft becomes an extension of the startup's team, owning technology responsibility like co-founders. They handle team management, risk mitigation, and act as the internal IT department.
+
+- **Crisis Handling &amp; Quality Assurance:** During tech crises, the team works tirelessly to resolve issues. They also ensure quality through manual and automation testing, a step many startups skip in the rush to deliver.
+
+- **Business-Specific Solutions:** They study the startup's industry and competition to deliver tailored solutions that provide a competitive edge, ensuring the technology aligns with business goals.
+
+In short, Mechsoft handles all the tech complexities so startup founders can focus on their vision, innovation, and growth.</td>
+          <td style="width:14%;">Mechsoft supports startups in technology management by acting as an affordable, trusted, and reliable tech partner, offering virtual CTO services and CTO-level guidance. This helps startups avoid common misconceptions about MVPs and other tech pitfalls, optimize budgets, and scale faster. Mechsoft handles the technology groundwork and architecture, allowing startups to focus on their innovations. For tough problems or algorithm creation, Mechsoft aims to deliver what may seem impossible. As a software consultancy with extensive experience in custom software product development for startups, Mechsoft assists with technology selection, validating and refining ideas, and planning phases of success. The partnership emphasizes reliability, trust, experience, and quality development that is both timely and affordable.</td>
+          <td style="width:14%;">Mechsoft supports startups in technology management by acting as an affordable, trusted, and reliable tech partner, offering virtual CTO services and CTO-level guidance. This helps startups avoid common misconceptions about MVPs and tech pitfalls, optimize budgets, and scale faster. Mechsoft handles the technology groundwork and architecture, allowing startups to focus on their innovations. They assist with technology selection, validating and refining ideas, and planning phases of success. For tough problems or algorithm creation, Mechsoft aims to deliver on challenging requirements. Their approach emphasizes reliability, trust, experience, and quality development that is both timely and affordable.</td>
+          <td style="width:8%;background:#d4edda;text-align:center;">
+            <strong>10/10</strong><br><span style="background:#28a745;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">PASS</span>
+          </td>
+          <td style="width:8%;background:#d4edda;text-align:center;">
+            <strong>10/10</strong><br><span style="background:#28a745;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">PASS</span>
+          </td>
+          <!-- <td style="width:8%;background:#d4edda;text-align:center;">
+            <strong>10/10</strong><br><span style="background:#28a745;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">PASS</span>
+          </td>
+          <td style="width:15%;text-align:center;"><span style="background:#28a745;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">No Issue</span></td> -->
+        </tr>
+        <tr>
+          <td style="width:5%;text-align:center;color:#6c757d;font-size:0.8em;">#3<br><small>single_source</small></td>
+          <td style="width:14%;"><strong>What industries does Mechsoft provide custom software solutions for?</strong></td>
+          <td style="width:14%;">Mechsoft provides custom software solutions across multiple industries, including:
+
+- Retail
+- Healthcare
+- Education
+- Food
+- Legal
+- Telecom
+- Fashion
+- And more
+
+They have powered over 20 industries through product development and delivered 40+ products across 150+ countries.</td>
+          <td style="width:14%;">Based solely on the provided content, Mechsoft provides custom software solutions for the following industries:
+
+- **Retail:** With over 10 years of experience in multi-country retail chains, they provide solutions like HCM and supplier contracts with complex workflows.
+- **Education:** With over 20 years of experience in the EdTech domain, they have worked on platforms like Math2Shine, online assessment, math engines, and emotional intelligence platforms like Knocean.
+- **Hospitality:** They develop custom booking engines for flights, hotels, cruises, and cars, integrating with Global Distribution Systems (GDS) like World-span and Amadeus to power B2B and B2C travel platforms.
+- **Healthcare:** They build software for homeopathy clinics, hospitals, and laboratory management systems, adapting to compliance, billing, and clinical workflows. Specific products include a homeopathic expert system, clinic management, patient management, and hospital management for government processes.
+- **Logistics:** They provide a platform to build any 3PL (Third-Party Logistics) software, including a flexible and scalable Logistics Management System (LMS) to manage the entire process from order to delivery.
+- **Legal and Compliance:** They offer solutions for case summarization, judgment search, and document reasoning.
+- **Human Resources:** They provide solutions for attendance analytics, predictive performance scoring, and HR co-pilots.</td>
+          <td style="width:14%;">Based solely on the provided content, Mechsoft provides custom software solutions for the following industries:
+
+- **Retail:** They have over 10 years of experience in multi-country retail chains, offering customized solutions like HCM and supplier contracts with complex workflows.
+- **Education:** With over 20 years of experience in the EdTech domain, they have developed products such as Math2Shine, online assessment platforms, math engines, and emotional intelligence platforms like Knocean. They also offer math worksheet generation and management software for School Math, Vedic math, and Abacus speed systems.
+- **Hospitality:** They develop world-class custom booking engines integrated with multiple platforms like GDS for flights, hotels, and cruises, powering both B2B and B2C travel platforms. They have worked with GDS systems such as World-span and Amadeus.
+- **Healthcare:** They build software for homeopathy clinics, hospitals, and laboratory management systems, including a Homeopathic expert system, clinic management, patient management products, and hospital management for specific government processes. Their systems adapt to compliance, billing, and clinical workflows.
+- **Logistics:** They provide a platform to build any 3PL logistics software, featuring a flexible, scalable, and customizable Logistics Management System (LMS) that manages the entire process from order to delivery.</td>
+          <td style="width:8%;background:#fff3cd;text-align:center;">
+            <strong>4/10</strong><br><span style="background:#ffc107;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">PARTIAL</span>
+          </td>
+          <td style="width:8%;background:#f8d7da;text-align:center;">
+            <strong>0/10</strong><br><span style="background:#dc3545;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">FAIL</span>
+          </td>
+          <!-- <td style="width:8%;background:#d4edda;text-align:center;">
+            <strong>10/10</strong><br><span style="background:#28a745;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">PASS</span>
+          </td>
+          <td style="width:15%;text-align:center;"><span style="background:#dc3545;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">Retrieval Problem</span></td> -->
+        </tr>
+        <tr>
+          <td style="width:5%;text-align:center;color:#6c757d;font-size:0.8em;">#4<br><small>single_source</small></td>
+          <td style="width:14%;"><strong>What types of problems does Mechsoft specialize in solving?</strong></td>
+          <td style="width:14%;">Mechsoft specializes in solving complex, mission-critical technology problems that other teams often struggle with or fail to deliver on. Their core focus is on tackling the toughest challenges across industries, particularly in areas where conventional approaches haven't worked.
+
+Specifically, they solve problems related to:
+
+- **Complex Algorithm and Engine Development:** This includes building algorithms, compilers, parsers, and engines. They have developed their own proprietary scripting language with its own compiler and interpreter, as well as web crawlers and a search engine.
+- **Failed or Stalled Projects:** Mechsoft frequently steps in when a company's existing tech team or vendor has failed to deliver. They take over projects mid-way, assess the situation, reduce risk, and get the project back on track.
+- **Mission-Critical Situations:** They handle tough problems with tight deadlines and complex integrations, acting as "tech commandos" to take over and deliver results.
+- **Non-Tech Founder Challenges:** For startup founders without a technical background, Mechsoft solves the problem of tech overwhelm. They act as a virtual CTO and extended IT team, handling all technical decisions, product development, team management, and risk mitigation so the founder can focus on their vision and business growth.
+- **Business Growth and Efficiency:** Their solutions are designed to help businesses grow or save costs, increase efficiency, and create new business models based on data and research.</td>
+          <td style="width:14%;">Based solely on the provided content, Mechsoft specializes in solving the following types of problems:
+
+- **Complex and custom software product development**, particularly for clients who have had unsuccessful experiences with previous teams.
+- **Mission-critical situations** involving tough problems, integrations, and limited time.
+- **Problems that no one else could solve**, where clients have failed to achieve results with other technology partners.
+- **Algorithm development** requiring unconventional, out-of-the-box thinking.
+- **Bad software infrastructure** that causes loss of time or productivity, which they address by connecting software infrastructure using their custom software product development expertise.
+- **Technology groundwork and architecture** for startups, allowing them to focus on their innovations while Mechsoft handles the tech side, including technology selection, idea validation, and planning phases of success.
+- **Legacy and outdated systems**, such as replacing a legacy logistics system with a scalable, automated platform.
+- **Complex workflows**, including supplier contracts with complex workflows for multi-country retail chains, and government document compliance workflows for expat employee management.
+- **Automation of complex workflows**, such as automating complex question translation workflows for an EdTech platform, saving hundreds of man-months.
+- **Leakages in fees collection** from suppliers, addressed through their Supplier Fees Automation Software.
+- **End-to-end logistics operations** through their flexible, scalable, and customizable 3PL logistics platform.
+- **Early detection of academic and emotional gaps** in schools through an AI-augmented education and emotion management platform.
+- **Lead management, follow-ups, and communication** for growing businesses with a budget-friendly CRM.
+- **Clinic and small hospital management**, including patient case records, OPD management, prescriptions, and patient billing.
+- **Custom AI development and enterprise-grade artificial intelligence software development**, including building intelligent systems, enhancing existing infrastructure, and delivering measurable outcomes.
+- **Agentic AI and workflow automation**, designing systems that can evaluate inputs, follow defined rules, coordinate multiple steps, and take controlled actions across applications.
+- **AI infrastructure optimization and rescue**, for businesses struggling with high operating costs, poor performance, or unmanaged infrastructure in their existing AI solutions.
+- **AI consultation and strategy**, helping organizations identify business processes where AI can create meaningful improvements and guiding them through proof of concept, pilot, and production stages.</td>
+          <td style="width:14%;">Based solely on the provided source content, Mechsoft specializes in solving the following types of problems:
+
+- **Complex &amp; Custom Software Product Development:** They enjoy challenges where previous teams have "burnt hands," and they handle complex products like interpreters, scripting languages, compilers, and search engines.
+- **Mission-Critical Situations:** They take over tough problems involving integrations and limited time.
+- **Unsolvable Problems:** They specialize in problems "no one could solve" and situations where clients have "failed in achieving results with technology partners."
+- **Algorithm Development:** They focus on unconventional, out-of-the-box thinking and algorithm development.
+- **Bad Software Infrastructure:** They address issues of lost time or productivity caused by bad software infrastructure, connecting it with their "intellect blocks."
+- **Startup Technology Pitfalls:** They help startups avoid misconceptions of MVPs and tech pitfalls, handling the technology groundwork and architecture so founders can focus on innovation.
+- **Technology Selection and Validation:** They assist in technology selection, validating and refining ideas, and planning phases of success.
+- **Business-Specific Needs:** They deliver tailored solutions across multiple industries (Retail, Healthcare, Education, Food, Legal, Telecom, Fashion, etc.) to streamline operations, improve user experience, and provide a competitive edge.
+- **AI Adoption and Implementation:** They help organizations explore, build, and optimize custom AI development, including identifying the right AI/ML solutions and enhancing existing infrastructure.
+- **Agentic AI and Workflow Automation:** They design agent-based systems for intelligent automation, handling multi-step workflows, dependencies, and validation layers to ensure accuracy and control.
+- **AI Product Development:** They design and develop AI/ML solutions, including agent-based automation, domain-specific chatbots, prediction models, decision engines, RAG systems, and custom LLM solutions.
+- **AI Strategy and Consultation:** They help businesses identify where AI can deliver tangible results, define implementation roadmaps, and guide projects through proof of concept to production.
+- **AI Infrastructure Optimization and Rescue:** They audit, stabilize, and optimize existing AI solutions that suffer from high operating costs, poor performance, or unmanaged infrastructure.
+- **Legacy Software Modernization:** They address problems caused by outdated software infrastructure that hinders productivity.
+- **Domain-Specific Challenges:**
+    - **Retail:** Customizing and implementing solutions like HCM and supplier contracts with complex workflows for multi-country retail chains.
+    - **Education:** Developing EdTech platforms like online assessment, math engines, and emotional intelligence platforms.
+    - **Hospitality:** Developing world-class booking engines integrating with GDS for flights, hotels, and cruises, powering B2B and B2C travel platforms.
+    - **Healthcare:** Building systems for homeopathy clinics, hospitals, and laboratory management that adapt to compliance, billing, and clinical workflows.
+    - **Logistics:** Building any 3PL logistics software with a flexible, scalable, and customizable Logistics Management System (LMS) platform.
+- **Cost and Productivity Issues:** They solve problems related to productivity per dollar spent, offering reliability, transparency, and quality as an outsourcing partner.</td>
+          <td style="width:8%;background:#d4edda;text-align:center;">
+            <strong>8/10</strong><br><span style="background:#28a745;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">PASS</span>
+          </td>
+          <td style="width:8%;background:#f8d7da;text-align:center;">
+            <strong>0/10</strong><br><span style="background:#dc3545;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">FAIL</span>
+          </td>
+          <!-- <td style="width:8%;background:#d4edda;text-align:center;">
+            <strong>10/10</strong><br><span style="background:#28a745;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">PASS</span>
+          </td>
+          <td style="width:15%;text-align:center;"><span style="background:#dc3545;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">Retrieval Problem</span></td> -->
+        </tr>
+        <tr>
+          <td style="width:5%;text-align:center;color:#6c757d;font-size:0.8em;">#5<br><small>single_source</small></td>
+          <td style="width:14%;"><strong>What kind of support does Mechsoft offer for technology and business emergencies?</strong></td>
+          <td style="width:14%;">Mechsoft provides the following support for technology and business emergencies:
+
+- **24/7 Assistance**: Round-the-clock help is available for both tech and business emergencies.
+- **Crisis Management**: For tech crises, the team works tirelessly, treating the situation as if it were their own startup, to resolve the issue.
+- **Mission-Critical Support**: For tough problems, integrations, or tight deadlines, their "tech commandos" take over to handle the situation.
+- **End-to-End Management**: They manage support, upgrades, and security to address emergencies comprehensively.</td>
+          <td style="width:14%;">Mechsoft offers 24/7 assistance during both technology and business emergencies.</td>
+          <td style="width:14%;">Mechsoft offers 24/7 assistance during both technology and business emergencies. This support is part of their role as a trusted technology partner, where they handle support, upgrades, and security end-to-end, allowing you to focus on growth. Additionally, their ongoing maintenance and support services include continuous updates, bug fixes, improvements, and domain-specific enhancements, backed by a team that built your product and understands it inside out. They also implement shadow resource planning—parallel team members familiar with your product—to ensure continuity and reliable support at all times.</td>
+          <td style="width:8%;background:#d4edda;text-align:center;">
+            <strong>10/10</strong><br><span style="background:#28a745;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">PASS</span>
+          </td>
+          <td style="width:8%;background:#f8d7da;text-align:center;">
+            <strong>0/10</strong><br><span style="background:#dc3545;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">FAIL</span>
+          </td>
+          <!-- <td style="width:8%;background:#d4edda;text-align:center;">
+            <strong>10/10</strong><br><span style="background:#28a745;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">PASS</span>
+          </td>
+          <td style="width:15%;text-align:center;"><span style="background:#dc3545;color:white;padding:2px 8px;border-radius:4px;font-size:0.8em;font-weight:bold;">Retrieval Problem</span></td> -->
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
